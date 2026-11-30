@@ -1,0 +1,20 @@
+# CMake build files
+build/
+cmake-build-*/
+
+# Compiled files
+*.o
+*.a
+*.so
+*.out
+
+# Executables
+*.exe
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
